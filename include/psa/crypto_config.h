@@ -433,7 +433,7 @@
  *
  * Uncomment this to allow your own alternate threading implementation.
  */
-//#define MBEDTLS_THREADING_ALT
+#define MBEDTLS_THREADING_ALT   /* eMule: custom Windows CRITICAL_SECTION impl in threading_alt.h */
 
 /**
  * \def MBEDTLS_THREADING_PTHREAD
@@ -467,7 +467,7 @@
  *
  * Enable this layer to allow use of mutexes within Mbed TLS
  */
-//#define MBEDTLS_THREADING_C
+#define MBEDTLS_THREADING_C     /* eMule: required for THREADING_ALT */
 
 /* Memory buffer allocator options */
 //#define MBEDTLS_MEMORY_ALIGN_MULTIPLE      4 /**< Align on multiples of this value */
